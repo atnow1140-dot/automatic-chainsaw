@@ -9,12 +9,13 @@
 
 | 用途 | サイト | URL | メモ |
 |---|---|---|---|
+| **背景動画** | **背景動画ダウンロード先（スプレッドシート）** | https://docs.google.com/spreadsheets/d/1jHH7tsMFGdez4ReUuRs7vIM6jWRFiUnKYlj5sxsSgzw/edit?usp=sharing | **講座で共有された背景動画のダウンロード先。まずここを見る** |
 | フォント | Google Fonts（Dela Gothic One） | https://fonts.google.com/specimen/Dela+Gothic+One | 無料。朗読ジャンルの視聴者に好まれるフォント |
 | 背景動画 | Pexels（ペクセルズ） | https://www.pexels.com/ja-jp/ | 無料・商用利用OK。海外素材が中心 |
 | 背景動画 | ビデオAC | https://video-ac.com/ | 日本の古民家など和の素材がある。講座側が有料で使っていて、DLした素材をGoogleドライブで共有してくれる |
 | 素材の受け取り | Googleドライブ | 台本に貼られているURL | 講座側が事前にDLした動画 |
 
-※動画の文字起こしにはURLそのものは入っていなかったので、公式サイトのURLを入れてある。講座で別のURLが配られていたら、そっちを優先して差し替える。
+※背景動画ダウンロード先のスプレッドシートは講座で共有されたもの。Google Fonts・Pexels・ビデオACは公式サイトのURL。
 
 ---
 
@@ -45,6 +46,7 @@
 ## 3. 背景動画の入手方法（2パターン）
 
 台本には「サイトURL＋検索キーワード」か「GoogleドライブのURL一覧」のどちらかが書いてある。
+背景動画のダウンロード先は上の **スプレッドシート** にまとまっている。
 
 ### パターンA：自分でPexelsから探す（キーワードが書いてある場合）
 1. Pexelsでキーワードを検索（例：「草刈り」）
